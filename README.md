@@ -1,4 +1,4 @@
-# User Manual Generator for Websites
+## User Manual Generator for Websites
 
 ## 📌 Project Objective
 The objective of this project is to build an **automated tool that generates step-by-step user manual guides for any website** by converting them into clear, professional documentation.
